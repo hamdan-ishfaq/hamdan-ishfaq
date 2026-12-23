@@ -1,45 +1,39 @@
-<a href="https://portfolio-hamdan-ishfaq.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Muhammad Hamdan Ishfaq. I build data pipelines and AI systems that run on your own hardware." width="100%">
-  </picture>
-</a>
+# Muhammad Hamdan Ishfaq
 
-<p>
-  <a href="https://portfolio-hamdan-ishfaq.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio" height="42"></picture></a>
-  <a href="https://www.linkedin.com/in/m-hamdan-ishfaq/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" height="42"></picture></a>
-  <a href="https://portfolio-hamdan-ishfaq.vercel.app/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-contact-dark.svg"><img src="assets/link-contact-light.svg" alt="Get in touch" height="42"></picture></a>
-</p>
+I build data pipelines and AI systems that run on local hardware. I'm a part-time Data Engineer Intern at Victreat Health Tech and a data science student at NUST, Islamabad, graduating June 2027. I'm looking for remote data or AI engineering roles and can work US hours.
 
-I'm a Data Engineer Intern at Victreat Health Tech and a final-year Data Science student at NUST in Islamabad, graduating in June 2027. I build for places where the data can't leave the building, and I publish the runs that failed next to the ones that worked. **Open to remote data and AI engineering roles.**
+[Portfolio](https://portfolio-hamdan-ishfaq.vercel.app) | [LinkedIn](https://www.linkedin.com/in/m-hamdan-ishfaq/) | [Contact](https://portfolio-hamdan-ishfaq.vercel.app/#contact)
 
-### Selected work
+## JurisGuard
 
-<a href="https://portfolio-hamdan-ishfaq.vercel.app/projects/jurisguard-v2">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/jurisguard-dark.svg">
-    <img src="assets/jurisguard-light.svg" alt="JurisGuard: legal research and contract review on one 6 GB laptop GPU, with no cloud services. 83.5% of clause checks correct, against 62% with a single AI call." width="100%">
-  </picture>
-</a>
+A self-hosted assistant that checks contracts for clauses and answers GDPR, BDSG, BGB and EU AI Act questions. It can run fully on one laptop with a 6 GB GPU.
 
-<a href="https://portfolio-hamdan-ishfaq.vercel.app/projects/haulrank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/haulrank-dark.svg">
-    <img src="assets/haulrank-light.svg" alt="HaulRank: ranks freight loads with a score you can reproduce. The AI explains the number and never sets it." width="100%">
-  </picture>
-</a>
+| Clause checks on 100 real US contracts (CUAD) | Correct of 1,000 |
+| :--- | ---: |
+| **JurisGuard** | **835** |
+| Same model, reading only the opening | 623 |
+| Always answering "missing" | 579 |
 
-<a href="https://portfolio-hamdan-ishfaq.vercel.app/projects/hermes">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hermes-dark.svg">
-    <img src="assets/hermes-light.svg" alt="HERMES: searches documents by meaning and by keyword, merges both rankings, then answers with sources." width="100%">
-  </picture>
-</a>
+It over-reports "missing" (126 of 165 mistakes), German contracts are untested and it is not in production.
 
-Code: [JurisGuard](https://github.com/hamdan-ishfaq/juris-slm), [HaulRank](https://github.com/hamdan-ishfaq/HAULRANK), [HERMES](https://github.com/hamdan-ishfaq/HERMES), [NEXUS](https://github.com/hamdan-ishfaq/NEXUS)
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/jurisguard-v2) | [Code](https://github.com/hamdan-ishfaq/juris-slm)
 
-### What I work with
+## Other projects
 
-**Data** Python, SQL, PostgreSQL, Apache Airflow, Redis, Celery<br>
-**AI** LangGraph, RAG and GraphRAG, MCP servers, on-premise LLM inference, YOLOv8<br>
-**Backend** FastAPI, Django REST, Docker
+**HaulRank** ranks freight loads for a small carrier by pay, empty miles and legal hours. The score is computed in plain Python; the language model never sets it. It runs on synthetic loads and has no users.<br>
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/haulrank) | [Code](https://github.com/hamdan-ishfaq/HAULRANK) | [Live demo](https://haulrank.vercel.app/)
+
+**Offline Judicial AI**, my final-year project (team of three, in progress), searches 24,113 Pakistani judgments. I build the retrieval. Over 2,000 test queries, adding a citation graph to hybrid search raised the share of applied provisions found in the top 10 from 24% to 69%. Always guessing the commonest provisions scores 55%.<br>
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/final-year-project)
+
+**DocFlow** rebuilds a public purchasing log (BPI 2019, 1,595,923 events) into SAP-shaped tables with DuckDB and dbt. 78.3% of invoiced, resolved items matched first time. Rule accuracy is not yet measured, and no SAP system is involved.<br>
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/docflow)
+
+**HERMES** answers from PDFs, web pages and video transcripts and shows its sources. Its search found the expected text for 13 of 20 self-written questions, then 20 of 20 after system and test were rebuilt together, so this is only a smoke test.<br>
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/hermes) | [Code](https://github.com/hamdan-ishfaq/HERMES)
+
+## What I work with
+
+Data: Python, SQL, dbt, DuckDB, PostgreSQL, Airflow, Redis, Celery<br>
+AI: retrieval and GraphRAG, LangGraph, MCP servers, local model inference, YOLOv8<br>
+Backend: FastAPI, Django REST, Docker
