@@ -1,6 +1,6 @@
 # Muhammad Hamdan Ishfaq
 
-I build data pipelines and AI systems that run on local hardware. I'm a part-time Data Engineer Intern at Victreat Health Tech and a data science student at NUST, Islamabad, graduating June 2027. I'm looking for remote data or AI engineering roles and can work US hours.
+I build full stack products, data pipelines and AI systems with Python and TypeScript. I'm a part-time Data Engineer Intern at Victreat Health Tech and a data science student at NUST, Islamabad, graduating May 2027. I'm looking for remote software, data or AI engineering roles and can work US hours. I'm also open to relocating to Europe.
 
 [Portfolio](https://portfolio-hamdan-ishfaq.vercel.app) | [LinkedIn](https://www.linkedin.com/in/m-hamdan-ishfaq/) | [Contact](https://portfolio-hamdan-ishfaq.vercel.app/#contact)
 
@@ -36,4 +36,4 @@ It over-reports "missing" (126 of 165 mistakes), German contracts are untested a
 
 Data: Python, SQL, dbt, DuckDB, PostgreSQL, Airflow, Redis, Celery<br>
 AI: retrieval and GraphRAG, LangGraph, MCP servers, local model inference, YOLOv8<br>
-Backend: FastAPI, Django REST, Docker
+Web: FastAPI, Django REST, TypeScript, React, Next.js, Flutter, Docker
