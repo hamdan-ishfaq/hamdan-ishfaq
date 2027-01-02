@@ -1,6 +1,6 @@
 # Muhammad Hamdan Ishfaq
 
-I build full stack products, data pipelines and AI systems with Python and TypeScript. I'm a part-time Data Engineer at Victreat Health Tech and a data science student at NUST, Islamabad, graduating May 2027. I'm looking for remote software, data or AI engineering roles and can work US hours. I'm also open to relocating with visa sponsorship from June 2027.
+I build full stack products, data pipelines and AI systems with Python and TypeScript. I'm a part-time Data Engineer at Victreat Health Tech. BS Data Science, NUST, Islamabad. I'm looking for remote software, data or AI engineering roles and can work US hours. I'm also open to relocating with visa sponsorship.
 
 [Portfolio](https://portfolio-hamdan-ishfaq.vercel.app) | [LinkedIn](https://www.linkedin.com/in/m-hamdan-ishfaq/) | [Contact](https://portfolio-hamdan-ishfaq.vercel.app/#contact)
 
@@ -16,7 +16,7 @@ Code writes every fact the agent shows, because the model made false claims when
 
 An agent workflow for a support inbox, built with LangGraph and MCP tools. It reads a message, looks up facts and drafts a reply. Anything it cannot fully answer goes to a person, and actions such as refunds need approval and run at most once.
 
-[Code](https://github.com/hamdan-ishfaq/NEXUS)
+[Case study](https://portfolio-hamdan-ishfaq.vercel.app/projects/nexus) | [Code](https://github.com/hamdan-ishfaq/NEXUS)
 
 ## JurisGuard
 
